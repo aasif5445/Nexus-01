@@ -1,0 +1,8 @@
+{
+  "name": "NEXUS 01",
+  "description": "Where artificial intelligence meets human evolution. A futuristic cybernetic research laboratory exploring neural interfaces, autonomous robotics, and human-machine systems.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
